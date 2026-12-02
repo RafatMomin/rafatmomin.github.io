@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rafat Momin · Computer Engineer</title>
+<meta name="description" content="Rafat Momin: computer engineer and software developer building video streaming infrastructure, backend services and embedded systems, with research in ML security. B.S. Computer Engineering, Iowa State University, December 2026.">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0B0E14" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#FAFAF8" media="(prefers-color-scheme: light)">
+<link rel="canonical" href="https://rafatmomin.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rafat Momin · Computer Engineer">
+<meta property="og:description" content="Video streaming infrastructure, backend services, embedded systems and ML security research. Available from January 2027.">
+<meta property="og:url" content="https://rafatmomin.github.io/">
+<meta property="og:image" content="https://rafatmomin.github.io/assets/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/site.css">
+<script>
+  // Apply the saved theme before first paint to avoid a flash.
+  (function () {
+    var t = null;
+    try { t = localStorage.getItem("theme"); } catch (e) {}
+    if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+    document.documentElement.classList.add("js");
+  })();
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Rafat Momin",
+  "jobTitle": "Computer Engineer",
+  "url": "https://rafatmomin.github.io/",
+  "email": "mailto:rafatmom@iastate.edu",
+  "alumniOf": {"@type": "CollegeOrUniversity", "name": "Iowa State University"},
+  "sameAs": ["https://github.com/RafatMomin", "https://www.linkedin.com/in/rafatmomin"]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="top">
+  <div class="wrap nav__inner">
+    <a class="brand" href="#top" aria-label="Rafat Momin, back to top">
+      <svg viewBox="0 0 28 28" width="28" height="28" aria-hidden="true"><rect x="1" y="1" width="26" height="26" rx="7" fill="none" stroke="currentColor" stroke-opacity=".35"/><path d="M6 19h4v-5h4v-6h4v3h4" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg>
+      <span>Rafat Momin</span>
+    </a>
+    <nav aria-label="Sections">
+      <ul class="nav__links">
+        <li><a href="#work">Work</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--ghost btn--sm" href="https://www.linkedin.com/in/rafatmomin">LinkedIn</a>
+      <button class="theme" type="button" aria-label="Toggle color theme" title="Toggle color theme">
+        <svg class="theme__sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        <svg class="theme__moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero__grid">
+    <div class="hero__copy">
+      <p class="eyebrow">Computer Engineering · Iowa State University</p>
+      <h1>Rafat Momin</h1>
+      <p class="hero__role">Computer Engineer · Software Developer · Systems &amp; ML Security Researcher</p>
+      <p class="hero__lede">I build software that has to hold up under real conditions: video pipelines that adapt when the network doesn't cooperate, telemetry that explains <em>why</em> playback broke, and firmware that talks to real hardware. I also study how machine-learning systems fail under attack, and where the defenses quietly stop working.</p>
+      <p class="status"><span class="status__dot" aria-hidden="true"></span>B.S. December 2026 · Available January 2027 · Open to relocation</p>
+      <div class="hero__cta">
+        <a class="btn btn--primary" href="#work">See selected work</a>
+        <a class="btn btn--ghost" href="https://github.com/RafatMomin">GitHub</a>
+        <a class="btn btn--ghost" href="mailto:rafatmom@iastate.edu">Email</a>
+      </div>
+    </div>
+    <figure class="hero__viz" aria-label="Illustration: an adaptive bitrate player stepping between 360p and 1080p renditions over time">
+      <svg viewBox="0 0 420 300" role="img" aria-hidden="true">
+        <g class="viz__rungs">
+          <line x1="64" x2="404" y1="50"  y2="50"/><text x="52" y="54">1080p</text>
+          <line x1="64" x2="404" y1="110" y2="110"/><text x="52" y="114">720p</text>
+          <line x1="64" x2="404" y1="170" y2="170"/><text x="52" y="174">480p</text>
+          <line x1="64" x2="404" y1="230" y2="230"/><text x="52" y="234">360p</text>
+        </g>
+        <path class="viz__trace" pathLength="1" d="M64,230 L112,230 L112,110 L184,110 L184,50 L242,50 L242,170 L290,170 L290,110 L330,110 L330,50 L404,50"/>
+        <circle class="viz__head" cx="404" cy="50" r="5"/>
+        <g class="viz__axis"><line x1="64" x2="404" y1="268" y2="268"/><text x="64" y="292">0 s</text><text x="404" y="292" text-anchor="end">bandwidth drops · recovers</text></g>
+      </svg>
+      <figcaption>Adaptive bitrate: the player trades picture quality for uninterrupted playback.</figcaption>
+    </figure>
+  </div>
+  <div class="wrap">
+    <dl class="facts">
+      <div><dt>Degree</dt><dd>B.S. Computer Engineering, Iowa State, Dec 2026</dd></div>
+      <div><dt>Looking for</dt><dd>Software, backend, embedded &amp; security engineering</dd></div>
+      <div><dt>Also open to</dt><dd>Graduate research in trustworthy ML</dd></div>
+      <div><dt>Location</dt><dd>Ames, Iowa · open to relocation</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- WORK -->
+<section class="section" id="work" aria-labelledby="work-h">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="eyebrow">01 · Engineering</p>
+      <h2 id="work-h">Selected engineering work</h2>
+      <p class="section__intro">Production-style systems with real measurements behind every number. Each links to code, tests and the raw benchmark output.</p>
+    </header>
+
+    <!-- StreamForge -->
+    <article class="project reveal" aria-labelledby="sf-h">
+      <div class="project__media">
+        <img src="assets/img/streamforge-player.webp" width="1280" height="1274" loading="lazy" alt="StreamForge player playing the Sintel trailer on a throttled link, with stats for nerds, bitrate and buffer charts, and the four-rung encoding ladder">
+      </div>
+      <div class="project__body">
+        <p class="project__kicker">Video infrastructure · Backend</p>
+        <h3 id="sf-h">StreamForge</h3>
+        <p class="project__tagline">Upload a video, get adaptive HLS and MPEG-DASH streaming out: transcoding pipeline, ABR player and network-throttling tests, end to end.</p>
+        <dl class="pd">
+          <div><dt>Problem</dt><dd>Serve one video to viewers on very different networks without freezing, which needs keyframe-aligned renditions the player can switch between at any segment boundary.</dd></div>
+          <div><dt>Built</dt><dd>Async FastAPI service, Celery + Redis workers running a single-decode FFmpeg ladder, one CMAF segment set shared by HLS and DASH, and a React player over hls.js and dash.js with live ABR telemetry.</dd></div>
+        </dl>
+        <ul class="metrics">
+          <li><strong>5.3×</strong><span>realtime encode: 60 s of 1080p to 4 renditions in 11.35 s</span></li>
+          <li><strong>0.7 s</strong><span>dash.js recovery decision after bandwidth returned, 1 stall in the run</span></li>
+          <li><strong>179</strong><span>automated tests, 93% backend line coverage</span></li>
+        </ul>
+        <ul class="chips" aria-label="Technologies"><li>Python</li><li>FastAPI</li><li>Celery</li><li>Redis</li><li>FFmpeg</li><li>PostgreSQL</li><li>S3</li><li>React</li><li>TypeScript</li><li>Docker</li><li>Playwright</li></ul>
+        <p class="links"><a href="https://github.com/RafatMomin/streamforge">Repository</a><a href="https://github.com/RafatMomin/streamforge#abr-test-results">ABR test results</a><a href="https://github.com/RafatMomin/streamforge/blob/main/docs/ARCHITECTURE.md">Architecture</a></p>
+      </div>
+
+      <div class="ladder" data-ladder>
+        <div class="ladder__head">
+          <div>
+            <h4>Same frame, four renditions</h4>
+            <p>Crops from the HLS renditions StreamForge produced for the <em>Sintel</em> trailer. This is the trade the player makes every few seconds.</p>
+          </div>
+          <div class="seg" role="radiogroup" aria-label="Rendition">
+            <button type="button" role="radio" aria-checked="false" data-r="360p" data-b="800 kbps">360p</button>
+            <button type="button" role="radio" aria-checked="false" data-r="480p" data-b="1.4 Mbps">480p</button>
+            <button type="button" role="radio" aria-checked="false" data-r="720p" data-b="2.8 Mbps">720p</button>
+            <button type="button" role="radio" aria-checked="true"  data-r="1080p" data-b="5 Mbps">1080p</button>
+          </div>
+        </div>
+        <div class="ladder__frame">
+          <img src="assets/img/ladder-1080p.webp" width="393" height="244" alt="Zoomed crop of the 1080p rendition at 5 Mbps" data-ladder-img>
+          <span class="ladder__tag" data-ladder-tag>1080p · 5 Mbps</span>
+        </div>
+        <noscript><p class="note">Enable JavaScript to switch renditions, or see the comparison in the <a href="https://github.com/RafatMomin/streamforge#see-the-ladder-same-frame-four-qualities">repository</a>.</p></noscript>
+        <p class="credit"><em>Sintel</em> © Blender Foundation, <a href="https://durian.blender.org">durian.blender.org</a>, CC BY 3.0.</p>
+      </div>
+    </article>
+
+    <!-- StreamPulse -->
+    <article class="project project--flip reveal" aria-labelledby="sp-h">
+      <div class="project__media">
+        <div class="tabs" data-tabs>
+          <div class="tabs__list" role="tablist" aria-label="StreamPulse screens">
+            <button type="button" role="tab" aria-selected="true" aria-controls="sp-1" id="sp-t1">Live overview</button>
+            <button type="button" role="tab" aria-selected="false" aria-controls="sp-2" id="sp-t2" tabindex="-1">Explore</button>
+            <button type="button" role="tab" aria-selected="false" aria-controls="sp-3" id="sp-t3" tabindex="-1">Alerts</button>
+          </div>
+          <div role="tabpanel" id="sp-1" aria-labelledby="sp-t1"><img src="assets/img/streampulse-overview.webp" width="1400" height="875" loading="lazy" alt="StreamPulse live overview: concurrent viewers, startup time, rebuffer ratio, QoE score and live ingest rate, with two active alerts"></div>
+          <div role="tabpanel" id="sp-2" aria-labelledby="sp-t2" hidden><img src="assets/img/streampulse-explore.webp" width="1400" height="875" loading="lazy" alt="StreamPulse explore view: CDN-B's QoE score dips during an injected outage"></div>
+          <div role="tabpanel" id="sp-3" aria-labelledby="sp-t3" hidden><img src="assets/img/streampulse-alerts.webp" width="1400" height="875" loading="lazy" alt="StreamPulse alerts and rules page"></div>
+        </div>
+      </div>
+      <div class="project__body">
+        <p class="project__kicker">Real-time analytics · Data</p>
+        <h3 id="sp-h">StreamPulse</h3>
+        <p class="project__tagline">Real-time video quality-of-experience analytics: player telemetry in, QoE metrics and scoped alerts out. Built with <a href="https://github.com/konokuzzaman">Md. Konok-uz-zaman</a>.</p>
+        <dl class="pd">
+          <div><dt>Problem</dt><dd>Answer “is anyone having a bad time right now, and why?” by turning raw playback events into QoE metrics and alerting on the specific CDN, device or player version that broke.</dd></div>
+          <div><dt>Built</dt><dd>TypeScript player SDK and simulator, FastAPI ingest over batched HTTP and WebSocket, idempotent writes into TimescaleDB, a sessionizer and hysteresis-based alert engine, React and Grafana dashboards.</dd></div>
+        </dl>
+        <ul class="metrics">
+          <li><strong>~3,000</strong><span>events/s ingest at p95 290 ms, single API process</span></li>
+          <li><strong>54×</strong><span>faster 24 h query (192 → 3.6 ms) with continuous aggregates</span></li>
+          <li><strong>66 s</strong><span>to detect an injected CDN outage, scoped to the right CDN</span></li>
+        </ul>
+        <ul class="chips" aria-label="Technologies"><li>Python</li><li>FastAPI</li><li>WebSocket</li><li>PostgreSQL</li><li>TimescaleDB</li><li>React</li><li>TypeScript</li><li>Grafana</li><li>Locust</li><li>Docker</li></ul>
+        <p class="links"><a href="https://github.com/RafatMomin/streampulse">Repository</a><a href="https://github.com/RafatMomin/streampulse#-measured-results">Benchmarks</a><a href="https://github.com/RafatMomin/streampulse/tree/main/docs/adr">Design decisions</a></p>
+      </div>
+    </article>
+
+    <!-- Servo platform -->
+    <article class="project project--wide reveal" aria-labelledby="sv-h">
+      <div class="project__body">
+        <p class="project__kicker">Embedded systems · Industry-sponsored senior design · 2026</p>
+        <h3 id="sv-h">Automated Servo Calibration Platform</h3>
+        <p class="project__tagline">A Raspberry Pi 5 platform that calibrates servos automatically for an industry prototype.</p>
+        <p>Python drives a PCA9685 PWM controller over I2C, reads GPIO limit switches and Hall-effect sensor feedback, and sweeps servo endpoints across 500–2500 µs pulse widths. A Flask interface and a JSON configuration and logging pipeline handle device control, monitoring and diagnostics. Built with a multidisciplinary team, turning client requirements into tested procedures.</p>
+        <ul class="chips" aria-label="Technologies"><li>Python</li><li>Flask</li><li>Raspberry Pi 5</li><li>PCA9685</li><li>I2C</li><li>PWM</li><li>GPIO</li></ul>
+        <p class="note">Source is client-owned and not public; the diagram is a simplified overview.</p>
+      </div>
+      <div class="project__media project__media--plain">
+        <img class="only-dark" src="assets/img/servo-system-dark.svg" width="1200" height="290" loading="lazy" alt="System overview: Flask operator UI, Python calibration controller on a Raspberry Pi 5, PCA9685 PWM driver over I2C to the servo, GPIO limit switches, Hall-effect sensor feedback, diagnostics and JSON logs">
+        <img class="only-light" src="assets/img/servo-system-light.svg" width="1200" height="290" loading="lazy" alt="">
+      </div>
+    </article>
+
+    <h3 class="subhead reveal">More engineering</h3>
+    <div class="cards">
+      <article class="card reveal">
+        <div class="card__art" aria-hidden="true">
+          <svg viewBox="0 0 320 190" class="pipe"><rect x="20" y="62" width="44" height="44" rx="8" class="pipe__st"/><text x="42" y="89" text-anchor="middle" class="pipe__lbl">IF</text><line x1="64" x2="80" y1="84" y2="84" class="pipe__reg"/><rect x="80" y="62" width="44" height="44" rx="8" class="pipe__st"/><text x="102" y="89" text-anchor="middle" class="pipe__lbl">ID</text><line x1="124" x2="140" y1="84" y2="84" class="pipe__reg"/><rect x="140" y="62" width="44" height="44" rx="8" class="pipe__st"/><text x="162" y="89" text-anchor="middle" class="pipe__lbl">EX</text><line x1="184" x2="200" y1="84" y2="84" class="pipe__reg"/><rect x="200" y="62" width="44" height="44" rx="8" class="pipe__st"/><text x="222" y="89" text-anchor="middle" class="pipe__lbl">MEM</text><line x1="244" x2="260" y1="84" y2="84" class="pipe__reg"/><rect x="260" y="62" width="44" height="44" rx="8" class="pipe__st"/><text x="282" y="89" text-anchor="middle" class="pipe__lbl">WB</text>
+            <path d="M222 106 C222 132 166 132 166 108" class="pipe__fwd"/><path d="M286 106 C286 146 174 146 174 108" class="pipe__fwd"/>
+            <text x="226" y="160" text-anchor="middle">forwarding to EX</text>
+            <rect x="78" y="22" width="108" height="22" rx="6" class="pipe__hz"/><text x="132" y="37" text-anchor="middle">hazard detection</text>
+            <line x1="102" y1="44" x2="102" y2="62" class="pipe__fwd"/>
+            <text x="160" y="180" text-anchor="middle">5-stage datapath · 32-bit MIPS</text>
+          </svg>
+        </div>
+        <p class="card__kicker">Computer architecture · team of two</p>
+        <h4><a href="https://github.com/RafatMomin/Pipeline_Processor-Software-Hardware-Scheduled-5-Stage">Pipelined MIPS Processor</a></h4>
+        <p>Two 32-bit, 5-stage MIPS datapaths in structural VHDL: one relying on compiler-inserted NOPs, one with hardware hazard detection and forwarding.</p>
+        <p class="card__result">Synthesized at <strong>58.04 MHz</strong> (software-scheduled) and <strong>53.27 MHz</strong> (hardware-scheduled), benchmarked on three MIPS programs.</p>
+        <ul class="chips chips--sm"><li>VHDL</li><li>ModelSim</li></ul>
+      </article>
+      <article class="card reveal">
+        <div class="card__art" aria-hidden="true">
+          <svg viewBox="0 0 320 190"><g class="sweep"><path d="M160 170 L40 170 A120 120 0 0 1 280 170 Z" class="sweep__fan"/><line x1="160" y1="170" x2="160" y2="50" class="sweep__beam"/></g><circle cx="92" cy="104" r="9" class="sweep__obj"/><circle cx="214" cy="88" r="14" class="sweep__obj"/><circle cx="252" cy="140" r="6" class="sweep__obj"/><rect x="142" y="158" width="36" height="14" rx="5" class="sweep__bot"/><text x="160" y="188" text-anchor="middle">0° – 180° scan</text></svg>
+        </div>
+        <p class="card__kicker">Embedded C · TM4C123G · iRobot Create 2</p>
+        <h4><a href="https://github.com/RafatMomin/autonomous-robot-tm4c">Autonomous Rover Firmware</a></h4>
+        <p>Firmware for a TM4C123G driving an iRobot Create 2: cliff and bump sensing, IR and ultrasonic scanning, servo sweeps and UART control.</p>
+        <p class="card__result">A 0–180° sensor sweep classifies each object by its measured physical width, all on the microcontroller.</p>
+        <ul class="chips chips--sm"><li>C</li><li>TM4C123G</li><li>UART</li><li>ADC</li></ul>
+      </article>
+      <article class="card card--wide reveal">
+        <p class="card__kicker">Mobile · Backend · team project</p>
+        <h4><a href="https://github.com/RafatMomin/smart-polling-voting-app">Smart Polling &amp; Voting App</a></h4>
+        <p>Android polling app with campus-geofenced eligibility and live results from a Spring Boot backend. I built Android features including the geofencing eligibility check, signup with OTP verification and the chatbot UI.</p>
+        <p class="links"><a href="https://github.com/RafatMomin/smart-polling-voting-app">Repository</a><a href="https://www.youtube.com/watch?v=RlSfbTIuS_M">Demo video</a></p>
+        <ul class="chips chips--sm" style="margin-top:20px"><li>Java</li><li>Android</li><li>Spring Boot</li><li>WebSocket</li><li>MySQL</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="section section--alt" id="experience" aria-labelledby="exp-h">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="eyebrow">02 · Experience</p>
+      <h2 id="exp-h">Where I've worked</h2>
+    </header>
+    <ol class="timeline">
+      <li class="reveal">
+        <p class="timeline__when">Oct 2026 – present</p>
+        <div><h3>Undergraduate Teaching Assistant, Digital Logic</h3><p class="timeline__org">Iowa State University</p>
+        <p>Debug student combinational, finite-state-machine and sequential control designs, explain the fixes, and give feedback on correctness and design trade-offs.</p></div>
+      </li>
+      <li class="reveal">
+        <p class="timeline__when">Jan 2026 – present</p>
+        <div><h3>Embedded Systems Engineer, Senior Design</h3><p class="timeline__org">Trigger Interactive · client project</p>
+        <p>The servo calibration platform above: embedded control and repeatable test infrastructure on Raspberry Pi 5, hardware/software debugging, and refining sensor placement and calibration accuracy with a multidisciplinary team.</p></div>
+      </li>
+      <li class="reveal">
+        <p class="timeline__when">2026 – present</p>
+        <div><h3>Undergraduate Researcher, ML Security</h3><p class="timeline__org">University of Akron · remote collaboration</p>
+        <p>Data-poisoning attacks and detection methods for ML models. See <a href="#research">research</a>.</p></div>
+      </li>
+      <li class="reveal">
+        <p class="timeline__when">May – Jul 2025</p>
+        <div><h3>Undergraduate Teaching Assistant, Computer Engineering</h3><p class="timeline__org">Electrical &amp; Computer Engineering, Iowa State University</p>
+        <p>Led recitations and office hours for about 40 students: Verilog and Quartus exercises, RTL simulation debugging and digital logic problem-solving.</p></div>
+      </li>
+      <li class="reveal">
+        <p class="timeline__when">May – Aug 2024</p>
+        <div><h3>Engineering Intern, Product Management / Technical Validation</h3><p class="timeline__org">Samsung R&amp;D Institute Bangladesh · Dhaka</p>
+        <p>Reviewed requirements, validated system-level features and debugged integration issues with cross-functional teams; documented findings and constraints for engineering reviews.</p></div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- RESEARCH -->
+<section class="section" id="research" aria-labelledby="res-h">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="eyebrow">03 · Research</p>
+      <h2 id="res-h">Research &amp; experimental systems</h2>
+      <p class="section__intro">I'm interested in what makes ML systems trustworthy in practice: how they are attacked, how attacks are detected, and how to measure honestly whether a defense works.</p>
+      <ul class="chips chips--quiet" aria-label="Research interests"><li>ML security</li><li>Backdoor attacks &amp; detection</li><li>Trustworthy AI</li><li>Industrial control system security</li><li>Side-channel analysis</li><li>Honeypots</li><li>AI benchmarking &amp; reasoning evaluation</li></ul>
+    </header>
+
+    <article class="research reveal" aria-labelledby="mg-h">
+      <div class="research__text">
+        <p class="project__kicker">ML security · Data poisoning</p>
+        <h3 id="mg-h">ModelGuard</h3>
+        <p>A controlled study of label-flipping attacks on a fraud classifier. An Isolation Forest detector, referenced on the majority class, finds the poisoned rows with <strong>0.94–0.96 precision and recall</strong> at 1–5% poisoning.</p>
+        <p>The more useful result is the crossover: removing flagged rows and retraining helps up to about 5%, then the detector's own false positives strip enough real data that the “repaired” model is worse than the poisoned one.</p>
+        <p class="links"><a href="https://github.com/RafatMomin/ModelGuard">Repository</a><a href="https://github.com/RafatMomin/ModelGuard/blob/main/ModelGuard_ModelCard.md">Model card</a></p>
+        <p class="note">Follow-on work on post-training backdoor detection is in progress and not yet public.</p>
+      </div>
+      <figure class="chart" data-chart>
+        <div class="chart__head">
+          <figcaption>Fraud-class F1 vs. share of training labels flipped</figcaption>
+          <div class="seg seg--sm" role="radiogroup" aria-label="Target model">
+            <button type="button" role="radio" aria-checked="true" data-m="rf">Random Forest</button>
+            <button type="button" role="radio" aria-checked="false" data-m="lr">Logistic Regression</button>
+          </div>
+        </div>
+        <div class="chart__plot" data-chart-plot>
+          <img class="only-dark" src="assets/img/modelguard-crossover-dark.svg" width="1200" height="330" alt="Random Forest F1: filtering helps up to about 5 percent poisoning and backfires at 10 and 20 percent">
+          <img class="only-light" src="assets/img/modelguard-crossover-light.svg" width="1200" height="330" alt="">
+        </div>
+        <ul class="legend" aria-hidden="true"><li><i class="l-clean"></i>clean baseline</li><li><i class="l-pois"></i>poisoned</li><li><i class="l-rec"></i>flagged rows removed, retrained</li></ul>
+        <p class="chart__readout" data-chart-readout aria-live="polite"></p>
+      </figure>
+    </article>
+
+    <h3 class="subhead reveal">Experimental systems</h3>
+    <div class="cards">
+      <article class="card reveal">
+        <p class="card__kicker">C++ · Vitis · Zynq-7000 / ZedBoard</p>
+        <h4><a href="https://github.com/RafatMomin/cnn-inference-engine-fpga">CNN Inference Engine on Zynq</a></h4>
+        <p>A C++ CNN inference engine with an 8×8 output-tiled, cache-aware convolution path and a fixed-point numeric core, running unmodified on an x86 host and the ZedBoard's ARM cores.</p>
+      </article>
+      <article class="card reveal">
+        <p class="card__kicker">Python · TensorFlow · CUDA · co-authored lab</p>
+        <h4><a href="https://github.com/RafatMomin/dnn-gpu-training-tinyimagenet">GPU Training &amp; Inference Profiling</a></h4>
+        <p>Training and profiling CNNs on 200-class TinyImageNet. On 1,000 images, batching lifted throughput from <strong>8.62 img/s</strong> (one image per call) to <strong>100.47 img/s</strong> at batch size 200.</p>
+        <div class="bars" aria-hidden="true"><span style="--v:8.6%">8.62</span><span style="--v:100%">100.47 img/s</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="section section--alt" id="skills" aria-labelledby="sk-h">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="eyebrow">04 · Capabilities</p>
+      <h2 id="sk-h">Technical capabilities</h2>
+      <p class="section__intro">Grouped by the kind of problem, and limited to what I've actually used.</p>
+    </header>
+    <div class="skills">
+      <section class="skill reveal"><h3>Software &amp; backend</h3><p>Async services, job queues and APIs that fail predictably.</p><ul><li>Python</li><li>FastAPI</li><li>Flask</li><li>Pydantic</li><li>SQLAlchemy</li><li>Celery</li><li>Redis</li><li>REST · SSE · WebSocket</li><li>Java</li><li>Spring Boot</li><li>Android</li><li>C / C++</li></ul></section>
+      <section class="skill reveal"><h3>Embedded &amp; hardware</h3><p>Firmware, peripherals and digital design, verified in simulation and on boards.</p><ul><li>C on TM4C123G</li><li>Raspberry Pi 5</li><li>PCA9685</li><li>PWM · GPIO · I2C · UART</li><li>VHDL</li><li>Verilog</li><li>ModelSim / QuestaSim</li><li>Quartus</li><li>Vivado · Vitis</li><li>Zynq-7000</li><li>Oscilloscopes · logic analyzers</li></ul></section>
+      <section class="skill reveal"><h3>Video &amp; media</h3><p>Encoding ladders, packaging and the player behavior they feed.</p><ul><li>FFmpeg</li><li>HLS</li><li>MPEG-DASH</li><li>CMAF</li><li>hls.js · dash.js</li><li>ABR</li><li>QoE metrics</li></ul></section>
+      <section class="skill reveal"><h3>ML &amp; security</h3><p>Attacks, detectors and the experiments that tell them apart.</p><ul><li>TensorFlow</li><li>scikit-learn</li><li>Anomaly detection</li><li>Data-poisoning evaluation</li><li>Fixed-point inference</li><li>GPU profiling</li></ul></section>
+      <section class="skill reveal"><h3>Data, cloud &amp; DevOps</h3><p>Reproducible stacks you can bring up with one command.</p><ul><li>PostgreSQL</li><li>TimescaleDB</li><li>S3 (boto3)</li><li>Docker / Compose</li><li>Nginx</li><li>Grafana</li><li>GitHub Actions</li></ul></section>
+      <section class="skill reveal"><h3>Testing &amp; diagnostics</h3><p>Measuring behavior instead of assuming it.</p><ul><li>pytest</li><li>Vitest</li><li>Playwright throttling</li><li>Locust</li><li>testcontainers</li><li>mypy</li><li>GDB</li><li>RTL testbenches</li></ul></section>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact" id="contact" aria-labelledby="ct-h">
+  <div class="wrap contact__inner reveal">
+    <p class="eyebrow">05 · Contact</p>
+    <h2 id="ct-h">Let's talk.</h2>
+    <p class="section__intro">I'm finishing my B.S. in December 2026 and available for full-time roles from January 2027, anywhere. I'm also glad to hear about graduate research in trustworthy ML.</p>
+    <p class="contact__mail"><a href="mailto:rafatmom@iastate.edu">rafatmom@iastate.edu</a></p>
+    <ul class="contact__links">
+      <li><a href="https://www.linkedin.com/in/rafatmomin">LinkedIn</a></li>
+      <li><a href="https://github.com/RafatMomin">GitHub</a></li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__inner">
+    <p>© 2026 Rafat Momin</p>
+    <p>Hand-built with HTML, CSS and a little JavaScript. <a href="https://github.com/RafatMomin/rafatmomin.github.io">Source</a></p>
+  </div>
+</footer>
+
+<script src="assets/js/site.js" defer></script>
+</body>
+</html>
